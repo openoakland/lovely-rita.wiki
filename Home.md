@@ -1,6 +1,6 @@
 Welcome to the lovely-rita wiki!
 
-We are trying to improve how parking enforcement in Oakland.
+We are trying to improve how parking is enforced in Oakland.
 
 ## FAQ
 **Are you looking for data?** 
