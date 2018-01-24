@@ -1,5 +1,7 @@
 Welcome to the lovely-rita wiki!
 
+## Overview
+
 We are trying to improve how parking is enforced in Oakland.
 
 ## FAQ
