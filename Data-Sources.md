@@ -1,5 +1,6 @@
 ### Citation Data
 * [Raw Data](https://drive.google.com/open?id=1wATwfUNkTuaIlOKET1RJIharZklp35M9)
+
 Notes: Original file from the city that we want to model all data cleaning from.
 * [Cleaned Data (.csv)](https://drive.google.com/open?id=1XI8N6GLmSg0sunv52JZVi209SWnPKe_c)
 Notes: Here's what to download if you want to play with our current data quickly.
