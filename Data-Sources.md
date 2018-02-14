@@ -17,7 +17,7 @@
 
     Notes: A zoning shapefile for the city. In order to provide a description of each zone, the 'Znlabel' attributes can be [looked up here](https://library.municode.com/ca/oakland/codes/planning_code?nodeId=TIT17PL_CH17.58CBCEBUDIZORE) using the search option.
 
-* [Meters (Single and Multi Space](https://drive.google.com/open?id=11nDiH7QgJfdr4rDnptxD2AphdNjALOmb)
+* [Meters (Single and Multi Space)](https://drive.google.com/open?id=11nDiH7QgJfdr4rDnptxD2AphdNjALOmb)
 
     Notes: 
 When looking at the "Meter_ID" field, any IDs that have formatting where the end of the ID has a dash followed by a number ( ex: W800-1, WG450-4, WM5000-6, 10300-1) will be a multispace meter (these usually service 5-10 spaces).
